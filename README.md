@@ -9,8 +9,8 @@ Commit counts are taken from each project's git history and are there to show th
 | [Afiati](afiati.md) | Healthcare platform, 7 user roles | 8 developers | 180+ commits, 2nd most active | Bloc · gRPC · Firebase · Shorebird | [Play](https://play.google.com/store/apps/details?id=com.health.altromeda) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%81%D9%8A%D8%AA%D9%8A/id6762403310) |
 | [Rashed](rashed.md) | Home-services marketplace, 4 user roles | 5 developers | 150+ commits, most active | Bloc · gRPC · Firebase | [Play](https://play.google.com/store/apps/details?id=com.rashed.altromeda) |
 | [Style](style.md) | Salon & field-service booking | 5 developers | 65+ commits | Riverpod · Freezed · gRPC · Hive | [Play](https://play.google.com/store/apps/details?id=com.nasmatelafia.style) · [App Store](https://apps.apple.com/eg/app/%D8%B3%D8%AA%D8%A7%D9%8A-%D9%84%D9%8A/id6766327981) |
-| [Qarar](qarar.md) | Real estate & auctions | — | — | Bloc · Clean Architecture · Firebase | [Play](https://play.google.com/store/apps/details?id=com.sat.qarar) · [App Store](https://apps.apple.com/eg/app/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%A7%D8%AA/id6747779230) |
-| [Haat](haat.md) | Food & grocery delivery, 3 apps | Team lead | Architect of all 3 apps; built the customer app solo | Riverpod · Retrofit · Pusher · Zego | — |
+| [Qarar](qarar.md) | Real estate & auctions | With a senior lead | Worked on the app from UI to store release | Bloc · Clean Architecture · Firebase | [Play](https://play.google.com/store/apps/details?id=com.sat.qarar) · [App Store](https://apps.apple.com/eg/app/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%A7%D8%AA/id6747779230) |
+| [Haat](haat.md) | Food & grocery delivery, 3 apps | 3 developers, team lead | Architect of all 3 apps; built the customer app solo | Riverpod · Retrofit · Pusher · Zego | — |
 | [Pukhar](pukhar.md) | On-demand laundry, customer + driver | Freelance | Rebrand and location-based ordering | Riverpod · Hive · Google Maps | — |
 | [Money Manager](money-manager.md) | Fleet / driver finance tracking | 5 developers | 65+ commits | Bloc · Supabase · Firebase · Hive | — |
 

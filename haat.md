@@ -1,6 +1,6 @@
 # Haat — Food & Grocery Delivery (3 apps)
 
-**Company:** High Code · **Period:** 2026 · **Platforms:** Android, iOS
+**Company:** High Code · **Period:** 2026 · **Team:** 3 developers · **Platforms:** Android, iOS
 **My role:** Team lead and architect across all three apps; sole developer of the customer app
 
 A delivery platform made of three Flutter apps:
