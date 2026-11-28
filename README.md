@@ -31,4 +31,4 @@ Commit counts are taken from each project's git history and are there to show th
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-saaid-1656021b0/) · [Portfolio](https://flutter-glow-sphere.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/ahmedsaaiddev/) · [Portfolio](https://flutter-glow-sphere.vercel.app/)
