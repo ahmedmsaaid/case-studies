@@ -27,7 +27,6 @@ Commit counts are taken from each project's git history and are there to show th
 
 - [flutter-architecture-sample](https://github.com/ahmedmsaaid/flutter-architecture-sample) — how I structure a Flutter app: Cubit, Either-based errors, injectable DI, 32 tests
 - [thaheen-task](https://github.com/ahmedmsaaid/thaheen-task) — offline-first LMS, Clean Architecture, 41 tests
-- [quick_app](https://github.com/ahmedmsaaid/quick_app) — customer + captain delivery app, built solo (480 Dart files)
 - [tanseeq_app](https://github.com/ahmedmsaaid/tanseeq_app) + [tanseeqBackEnd](https://github.com/ahmedmsaaid/tanseeqBackEnd) — Flutter app with my own Node/TypeScript API
 
 ## Contact
